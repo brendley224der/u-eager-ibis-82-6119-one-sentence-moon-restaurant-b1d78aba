@@ -1,0 +1,2 @@
+# u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba
+make.fun entry: one-sentence restaurant review of the Moon (pure-stdlib Python program)
